@@ -163,11 +163,11 @@ All five training scripts support all five compressors:
 | `sft.sh` | Question + options with the reference rationale and answer as targets (reference-target SFT baseline) |
 
 Edit the settings at the top of the chosen `.sh` file, then run it with `bash`.
-For example, to use OmniZip at 15% training retention, set:
+For the default DivPrune training setup, keep these settings.
 
 ```bash
-METHOD=omnizip
-RETAINED_RATIO=0.15
+METHOD=divprune
+RETAINED_RATIO=0.05
 ```
 
 - `METHOD`: `uniform`, `divprune`, `divprune_merge_weighted`, `omnizip`, `seats`.
@@ -206,14 +206,13 @@ bash scripts/eval/all.sh
 bash scripts/eval/worldsense.sh
 ```
 
-To evaluate another model or compression budget, edit the settings at the top
-of the chosen evaluation script:
+These settings evaluate the default DivPrune model on WorldSense at 5% retention.
 
 ```bash
-METHOD=omnizip
-RETAINED_RATIO=0.15
-MODEL_PATH="outputs/merged/omnizip_15_default"
-OUTPUT_DIR="outputs/eval/omnizip_15_default/worldsense"
+METHOD=divprune
+RETAINED_RATIO=0.05
+MODEL_PATH="outputs/merged/divprune_5_default"
+OUTPUT_DIR="outputs/eval/divprune_5_default/worldsense"
 ```
 
 To evaluate before training, set `MODEL_PATH="checkpoints/Qwen2.5-Omni-7B"`.
