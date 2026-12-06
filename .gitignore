@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+datasets/manifests/
+datasets/manifests_*/
+datasets/downloads/
+checkpoints/
+outputs/
+logs/
+*.safetensors
+*.bin
+*.pt
+*.mp4
+*.wav
+.env
+*.local.json

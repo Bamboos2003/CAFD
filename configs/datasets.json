@@ -1,0 +1,22 @@
+{
+  "worldsense": {
+    "data_path": "datasets/downloads/WorldSense/worldsense_qa.json",
+    "video_dir": "datasets/downloads/WorldSense/videos"
+  },
+  "dailyomni": {
+    "data_path": "datasets/downloads/DailyOmni/qa.json",
+    "video_dir": "datasets/downloads/DailyOmni/Videos"
+  },
+  "avut": {
+    "data_path": "datasets/downloads/AVUTBench/AV_Human_data.json",
+    "video_dir": "datasets/downloads/AVUTBench/AV_Human_videos_h264"
+  },
+  "omnivideobench": {
+    "data_path": "datasets/downloads/OmniVideoBench/data.parquet",
+    "video_dir": "datasets/downloads/OmniVideoBench"
+  },
+  "videomme": {
+    "data_path": "datasets/downloads/Video-MME/video-mme-test.arrow",
+    "video_dir": "datasets/downloads/Video-MME/data"
+  }
+}

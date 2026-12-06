@@ -1,0 +1,267 @@
+{
+  "benchmarks": {
+    "worldsense": {
+      "seed": 42,
+      "target_fps": 2.0,
+      "max_num_frames": 128,
+      "video_min_pixels": 100352,
+      "video_max_pixels": 100352,
+      "audio_max_seconds": null,
+      "use_audio_in_video": "auto"
+    },
+    "dailyomni": {
+      "seed": 42,
+      "target_fps": 2.0,
+      "max_num_frames": 128,
+      "video_min_pixels": 100352,
+      "video_max_pixels": 100352,
+      "audio_max_seconds": null,
+      "use_audio_in_video": "auto"
+    },
+    "avut": {
+      "seed": 42,
+      "target_fps": 2.0,
+      "max_num_frames": 128,
+      "video_min_pixels": 100352,
+      "video_max_pixels": 100352,
+      "audio_max_seconds": null,
+      "use_audio_in_video": "auto"
+    },
+    "omnivideobench": {
+      "seed": 42,
+      "target_fps": 2.0,
+      "max_num_frames": 256,
+      "video_min_pixels": 100352,
+      "video_max_pixels": 100352,
+      "audio_max_seconds": 300.0,
+      "use_audio_in_video": "auto"
+    },
+    "videomme": {
+      "seed": 42,
+      "target_fps": 2.0,
+      "max_num_frames": 768,
+      "video_min_pixels": 100352,
+      "video_max_pixels": 100352,
+      "audio_max_seconds": 300.0,
+      "use_audio_in_video": "auto"
+    }
+  },
+  "budgets": {
+    "full": {
+      "100": {
+        "compression_method": "none",
+        "retained_ratio": null
+      }
+    },
+    "uniform": {
+      "35": {
+        "compression_method": "uniform",
+        "retained_ratio": 0.35
+      },
+      "25": {
+        "compression_method": "uniform",
+        "retained_ratio": 0.25
+      },
+      "15": {
+        "compression_method": "uniform",
+        "retained_ratio": 0.15
+      },
+      "10": {
+        "compression_method": "uniform",
+        "retained_ratio": 0.1
+      },
+      "5": {
+        "compression_method": "uniform",
+        "retained_ratio": 0.05
+      }
+    },
+    "divprune": {
+      "35": {
+        "compression_method": "divprune",
+        "retained_ratio": 0.35,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.65,
+        "divprune_base_video_retained_ratio": 0.3
+      },
+      "25": {
+        "compression_method": "divprune",
+        "retained_ratio": 0.25,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.55,
+        "divprune_base_video_retained_ratio": 0.2
+      },
+      "15": {
+        "compression_method": "divprune",
+        "retained_ratio": 0.15,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.45,
+        "divprune_base_video_retained_ratio": 0.1
+      },
+      "10": {
+        "compression_method": "divprune",
+        "retained_ratio": 0.1,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.35,
+        "divprune_base_video_retained_ratio": 0.06
+      },
+      "5": {
+        "compression_method": "divprune",
+        "retained_ratio": 0.05,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.175,
+        "divprune_base_video_retained_ratio": 0.03
+      }
+    },
+    "divprune_merge_weighted": {
+      "35": {
+        "compression_method": "divprune_merge_weighted",
+        "retained_ratio": 0.35,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.65,
+        "divprune_base_video_retained_ratio": 0.3,
+        "merge_anchor_weight": 0.7
+      },
+      "25": {
+        "compression_method": "divprune_merge_weighted",
+        "retained_ratio": 0.25,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.55,
+        "divprune_base_video_retained_ratio": 0.2,
+        "merge_anchor_weight": 0.7
+      },
+      "15": {
+        "compression_method": "divprune_merge_weighted",
+        "retained_ratio": 0.15,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.45,
+        "divprune_base_video_retained_ratio": 0.1,
+        "merge_anchor_weight": 0.7
+      },
+      "10": {
+        "compression_method": "divprune_merge_weighted",
+        "retained_ratio": 0.1,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.35,
+        "divprune_base_video_retained_ratio": 0.06,
+        "merge_anchor_weight": 0.7
+      },
+      "5": {
+        "compression_method": "divprune_merge_weighted",
+        "retained_ratio": 0.05,
+        "divprune_window_mode": "global",
+        "divprune_av_group_mode": "separate",
+        "divprune_base_audio_retained_ratio": 0.175,
+        "divprune_base_video_retained_ratio": 0.03,
+        "merge_anchor_weight": 0.7
+      }
+    },
+    "omnizip": {
+      "35": {
+        "compression_method": "omnizip",
+        "retained_ratio": 0.35,
+        "omnizip_audio_favored_multiplier": 3.0,
+        "omnizip_contextual_to_video_ratio": 0.2,
+        "omnizip_g": 3
+      },
+      "25": {
+        "compression_method": "omnizip",
+        "retained_ratio": 0.25,
+        "omnizip_audio_favored_multiplier": 3.0,
+        "omnizip_contextual_to_video_ratio": 0.2,
+        "omnizip_g": 3
+      },
+      "15": {
+        "compression_method": "omnizip",
+        "retained_ratio": 0.15,
+        "omnizip_audio_favored_multiplier": 3.0,
+        "omnizip_contextual_to_video_ratio": 0.2,
+        "omnizip_g": 3
+      },
+      "10": {
+        "compression_method": "omnizip",
+        "retained_ratio": 0.1,
+        "omnizip_audio_favored_multiplier": 3.0,
+        "omnizip_contextual_to_video_ratio": 0.2,
+        "omnizip_g": 3
+      },
+      "5": {
+        "compression_method": "omnizip",
+        "retained_ratio": 0.05,
+        "omnizip_audio_favored_multiplier": 3.0,
+        "omnizip_contextual_to_video_ratio": 0.2,
+        "omnizip_g": 3
+      }
+    },
+    "seats": {
+      "35": {
+        "compression_method": "seats",
+        "seats_video_ratio": 0.3,
+        "seats_audio_ratio": 0.65,
+        "encoder_ratio_scale": 1.4,
+        "grid_in_window": 2,
+        "sec_in_audio_window": 2,
+        "progressive_drop_layers": "16-18-20",
+        "late_block_layer": 24,
+        "progressive_schedule": "exp",
+        "inter_window_softmax_temp": 0.1
+      },
+      "25": {
+        "compression_method": "seats",
+        "seats_video_ratio": 0.2,
+        "seats_audio_ratio": 0.55,
+        "encoder_ratio_scale": 1.4,
+        "grid_in_window": 2,
+        "sec_in_audio_window": 2,
+        "progressive_drop_layers": "16-18-20",
+        "late_block_layer": 24,
+        "progressive_schedule": "exp",
+        "inter_window_softmax_temp": 0.1
+      },
+      "15": {
+        "compression_method": "seats",
+        "seats_video_ratio": 0.1,
+        "seats_audio_ratio": 0.45,
+        "encoder_ratio_scale": 1.4,
+        "grid_in_window": 2,
+        "sec_in_audio_window": 2,
+        "progressive_drop_layers": "16-18-20",
+        "late_block_layer": 24,
+        "progressive_schedule": "exp",
+        "inter_window_softmax_temp": 0.1
+      },
+      "10": {
+        "compression_method": "seats",
+        "seats_video_ratio": 0.06,
+        "seats_audio_ratio": 0.35,
+        "encoder_ratio_scale": 1.4,
+        "grid_in_window": 2,
+        "sec_in_audio_window": 2,
+        "progressive_drop_layers": "16-18-20",
+        "late_block_layer": 24,
+        "progressive_schedule": "exp",
+        "inter_window_softmax_temp": 0.1
+      },
+      "5": {
+        "compression_method": "seats",
+        "seats_video_ratio": 0.031451,
+        "seats_audio_ratio": 0.094353,
+        "encoder_ratio_scale": 1.4,
+        "grid_in_window": 2,
+        "sec_in_audio_window": 2,
+        "progressive_drop_layers": "16-18-20",
+        "late_block_layer": 24,
+        "progressive_schedule": "exp",
+        "inter_window_softmax_temp": 0.1
+      }
+    }
+  }
+}

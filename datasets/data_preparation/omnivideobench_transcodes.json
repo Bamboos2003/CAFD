@@ -1,0 +1,12 @@
+{
+  "transcoded": [
+    {
+      "video_filename": "video_605.mp4",
+      "video_codec": "libx264",
+      "crf": 18,
+      "preset": "medium",
+      "audio_codec": "copy",
+      "faststart": false
+    }
+  ]
+}

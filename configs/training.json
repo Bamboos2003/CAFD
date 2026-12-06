@@ -1,0 +1,47 @@
+{
+  "defaults": {
+    "learning_rate": 0.000005,
+    "num_train_epochs": 2,
+    "per_device_train_batch_size": 1,
+    "gradient_accumulation_steps": 4,
+    "seed": 42,
+    "lora_rank": 64,
+    "lora_alpha": 128,
+    "lora_dropout": 0,
+    "lora_target_scope": "thinker_text_decoder",
+    "lora_target_leaf_modules": "q_proj,k_proj,v_proj,o_proj,gate_proj,up_proj,down_proj",
+    "bf16": true,
+    "gradient_checkpointing": true,
+    "attention_implementation": "flash_attention_2",
+    "warmup_ratio": 0.05,
+    "max_grad_norm": 1,
+    "dataloader_drop_last": false,
+    "save_steps": 50,
+    "logging_steps": 1,
+    "evaluation_strategy": "no",
+    "load_best_model_at_end": false,
+    "max_steps": -1,
+    "target_fps": 2,
+    "max_num_frames": 128,
+    "video_min_pixels": 100352,
+    "video_max_pixels": 100352,
+    "use_audio_in_video": "auto",
+    "ema_decay": 0.999,
+    "jsd_beta": 0.5,
+    "distill_temperature": 1,
+    "pointwise_divergence_clip": 0.05,
+    "max_completion_length": 512,
+    "rollout_temperature": 1,
+    "rollout_top_p": 1,
+    "rollout_top_k": 20
+  },
+  "methods": {
+    "uniform": {},
+    "divprune": {},
+    "divprune_merge_weighted": {},
+    "omnizip": {},
+    "seats": {
+      "gradient_checkpointing": false
+    }
+  }
+}
